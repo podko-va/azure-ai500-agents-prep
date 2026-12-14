@@ -1,0 +1,5 @@
+# cp terraform.tfvars.example terraform.tfvars   (terraform.tfvars is in .gitignore)
+location = "eastus2"
+prefix   = "agentlab"
+env      = "dev"
+# developer_group_object_id = "55555555-6666-7777-8888-999999999999"

@@ -1,0 +1,30 @@
+{
+  "version": "1.0",
+  "scenarios": {
+    "health": {
+      "requests": [
+        {
+          "requestName": "health",
+          "responseVariables": [],
+          "queryParameters": [],
+          "requestType": "URL",
+          "endpoint": "https://app-agentlab-dev-01.azurewebsites.net/api/health",
+          "headers": {},
+          "body": null,
+          "method": "GET",
+          "requestBodyFormat": null
+        }
+      ],
+      "csvDataSetConfigList": []
+    }
+  },
+  "testSetup": [
+    {
+      "virtualUsersPerEngine": 10,
+      "durationInSeconds": 300,
+      "loadType": "Linear",
+      "scenario": "health",
+      "rampUpTimeInSeconds": 30
+    }
+  ]
+}

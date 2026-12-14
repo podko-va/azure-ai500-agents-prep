@@ -1,0 +1,16 @@
+{
+  "name": "__KB__",
+  "knowledgeSources": [ { "name": "__KS__" } ],
+  "models": [
+    {
+      "kind": "azureOpenAI",
+      "azureOpenAIParameters": {
+        "resourceUri": "__OPENAI_URL__",
+        "deploymentId": "__CHAT_DEPLOYMENT__",
+        "modelName": "__CHAT_MODEL__"
+      }
+    }
+  ],
+  "retrievalReasoningEffort": { "kind": "low" },
+  "outputMode": "answerSynthesis"
+}

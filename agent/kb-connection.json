@@ -1,0 +1,12 @@
+{
+  "name": "__KB_CONNECTION__",
+  "type": "Microsoft.MachineLearningServices/workspaces/connections",
+  "properties": {
+    "authType": "ProjectManagedIdentity",
+    "category": "RemoteTool",
+    "target": "__KB_MCP_URL__",
+    "isSharedToAll": true,
+    "audience": "https://search.azure.com/",
+    "metadata": { "ApiType": "Azure" }
+  }
+}

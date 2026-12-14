@@ -1,0 +1,20 @@
+version: v0.1
+testId: locust-app-search
+displayName: Locust - app health + search
+testPlan: locustfile.py
+testType: Locust
+engineInstances: 1
+env:
+  - name: LOCUST_HOST
+    value: https://app-agentlab-dev-01.azurewebsites.net
+  - name: LOCUST_USERS
+    value: "10"
+  - name: LOCUST_SPAWN_RATE
+    value: "2"
+  - name: LOCUST_RUN_TIME
+    value: "300"
+  - name: SEARCH_URL
+    value: https://srch-agentlab-dev-01.search.windows.net/indexes/doc-chunks-v1/docs/search?api-version=2026-10-01
+failureCriteria:
+  - avg(response_time_ms) > 1500
+  - percentage(error) > 5

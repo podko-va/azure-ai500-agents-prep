@@ -1,0 +1,15 @@
+{
+  "name": "__KS__",
+  "kind": "searchIndex",
+  "description": "Document chunks with keywords, vectors and a semantic config.",
+  "searchIndexParameters": {
+    "searchIndexName": "__INDEX__",
+    "semanticConfigurationName": "default-semantic-config",
+    "sourceDataFields": [
+      { "name": "chunk_id" },
+      { "name": "section_title" },
+      { "name": "source_url" },
+      { "name": "page_start" }
+    ]
+  }
+}

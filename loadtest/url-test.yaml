@@ -1,0 +1,13 @@
+version: v0.1
+testId: smoke-health
+displayName: Smoke test - health endpoint
+description: 10 users for 5 minutes on one engine. Cheapest useful run.
+testPlan: requests.json
+testType: URL
+engineInstances: 1
+failureCriteria:
+  - avg(response_time_ms) > 500
+  - percentage(error) > 5
+autoStop:
+  errorPercentage: 80
+  timeWindow: 60

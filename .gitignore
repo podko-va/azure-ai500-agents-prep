@@ -1,0 +1,41 @@
+# local config with real names / IDs
+config.env
+*.env
+!config.example.env
+.env*
+
+# backups, dumps, secrets (scripts/backup.sh writes to $HOME by default; this catches a custom out_dir)
+azure-backup-*/
+*backup*/
+secrets/
+mongo/*.gz
+*.archive.gz
+REPORT.txt
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.pem
+*.key
+*.pfx
+src.yaml
+dest.yaml
+mongo.yaml
+
+# scratch files from the notes
+vec.json
+app-settings.json
+
+# load test results and filled templates
+loadtest-results/
+*.filled.json
+__pycache__/
+
+# IaC
+.terraform/
+terraform.tfvars
+infra/bicep/main.json
+# exported live settings have real subscription IDs / names → keep them in a PRIVATE repo, not this public one
+state/
+
+# Claude Code local files
+.claude/
